@@ -1,0 +1,4 @@
+numerical
+tests
+*.o
+.DS_Store
